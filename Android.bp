@@ -35,7 +35,7 @@ rust_library_host {
     name: "libsec1",
     crate_name: "sec1",
     cargo_env_compat: true,
-    cargo_pkg_version: "0.3.0",
+    cargo_pkg_version: "0.7.3",
     srcs: ["src/lib.rs"],
     edition: "2021",
     features: [
@@ -55,7 +55,7 @@ rust_library_rlib {
     name: "libsec1_nostd",
     crate_name: "sec1",
     cargo_env_compat: true,
-    cargo_pkg_version: "0.3.0",
+    cargo_pkg_version: "0.7.3",
     srcs: ["src/lib.rs"],
     edition: "2021",
     features: [
